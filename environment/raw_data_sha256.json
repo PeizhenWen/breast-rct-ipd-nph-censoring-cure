@@ -1,0 +1,38 @@
+{
+  "enriched/ctgov_phase3_breast_results_full.json.gz": {
+    "bytes": 6157495,
+    "sha256": "fae591498faaa5900ce27dbe97573cd3a08f25f3a9801f81ed94d7805981e11a"
+  },
+  "enriched/ema_epar_medicines.json": {
+    "bytes": 6832417,
+    "sha256": "39b6ca5db7cbe56c7e6bcd4939753f6c74fcc6bb5666f59d816cbfd23115ef57"
+  },
+  "enriched/esmo_mcbs_v2_scorecards_official.json": {
+    "bytes": 1310971,
+    "sha256": "335c266db4d10d4c6661a0c1713f9f08fc65874d08915f7e10146644291c5230"
+  },
+  "primary/ctgov_phase3_breast_all.csv": {
+    "bytes": 3933443,
+    "sha256": "2abd8c167eccbca98054c22df162b475fea510de4b6d9212222bbff156f88959"
+  },
+  "primary/ctgov_phase3_breast_with_results.json.gz": {
+    "bytes": 291758,
+    "sha256": "4378c0581cd2b50e936aaf9dea40c73b62195b83c73c0fa706611b6b4f127ad8"
+  },
+  "primary/drugsfda_modern_breast_approvals.json": {
+    "bytes": 54190,
+    "sha256": "12c4f792c688ded2b547e8541f1afa1e1d845cc00e82fdfeb92bbac259ce8397"
+  },
+  "validation/msk_chord_2024_breast_clinical_patient.tsv": {
+    "bytes": 911543,
+    "sha256": "c078a36bbf98512b60b361a32ea48494e37c303c9a12763c613b2cfaf5eb5129"
+  },
+  "validation/msk_chord_2024_breast_clinical_sample.tsv": {
+    "bytes": 1419999,
+    "sha256": "b8cf3262e503929d4e28e4a7e64764c12df5c4f1a41cdade7f556fb164cb96ec"
+  },
+  "validation/scanb_staaf2022_clinical_MOESM2_ESM.xlsx": {
+    "bytes": 5253636,
+    "sha256": "edf9947cbe6ff27ff058232792ddfa34b21e2e927f51d732638de379344ee419"
+  }
+}

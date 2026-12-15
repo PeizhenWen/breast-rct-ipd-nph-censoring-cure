@@ -1,0 +1,97 @@
+nctId,trialName,source,in_esmo,subtype,setting,drug_class,enrollment,primary_completion_year,modern_2018_plus,masking,surr_endpoint,surr_hr,surr_lo,surr_hi,os_hr,os_lo,os_hi
+NCT03262935,TULIP,CT.gov v2,False,HER2+,Metastatic,ADC,437,2021,True,NONE,PFS,0.6401,0.4885,0.8389,0.868,0.676,1.1145
+NCT02425891,A Study of Atezolizumab in Combination With N,CT.gov v2,True,TNBC,Metastatic,ICI,902,2020,True,DOUBLE,PFS,0.8,0.69,0.92,0.87,0.75,1.02
+NCT00418028,Standard Versus Continuous Capecitabine in Ad,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,195,2011,False,NONE,PFS,1.3,0.9,1.7,0.91,0.66,1.25
+NCT01740427,A Study of Palbociclib (PD-0332991) + Letrozo,CT.gov v2,True,HR+/HER2-,Metastatic,CDK4/6i,666,2016,False,QUADRUPLE,PFS,0.576,0.463,0.718,0.956,0.777,1.177
+NCT00253422,SoFEA,CT.gov v2,False,HR+/HER2-,Metastatic,PI3K/AKT/SERD/ET,698,2022,True,TRIPLE,PFS,1.03,0.86,1.24,0.99,0.82,1.19
+NCT01419197,TH3RESA,CT.gov v2,False,HER2+,Metastatic,ADC,602,2013,False,NONE,PFS,0.528,0.422,0.661,0.552,0.369,0.826
+NCT00528567,BEATRICE Study: A Study of Bevacizumab (Avast,CT.gov v2,False,TNBC,Early,Cytotoxic/Other,2591,2012,False,NONE,iDFS/DFS/EFS,0.87,0.71,1.07,0.93,0.74,1.17
+NCT01958021,MONALEESA-2,CT.gov v2,True,HR+/HER2-,Metastatic,CDK4/6i,668,2016,False,QUADRUPLE,PFS,0.556,0.429,0.72,0.765,0.628,0.932
+NCT00950300,A Study to Compare Subcutaneous (SC) Versus I,CT.gov v2,False,HER2+,Early,HER2-Targeted,596,2011,False,NONE,iDFS/DFS/EFS,0.98,0.74,1.29,0.94,0.61,1.45
+NCT01644890,A Phase III Study of NK105 in Patients With B,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,436,2016,False,NONE,PFS,1.255,0.989,1.592,1.197,0.885,1.62
+NCT02574455,ASCENT,CT.gov v2,True,TNBC,Metastatic,ADC,529,2020,True,NONE,PFS,0.387,0.305,0.492,0.514,0.422,0.625
+NCT01091168,Trial of Vinflunine Versus Alkylating Agent i,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,594,2012,False,NONE,PFS,0.94,0.8,1.12,1.04,0.86,1.25
+NCT00066690,SOFT,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,3066,2014,False,NONE,iDFS/DFS/EFS,0.83,0.66,1.04,0.67,0.48,0.92
+NCT00070564,"S0221 Adjuvant Doxorubicin, Cyclophosphamide,",CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,3294,2015,False,NONE,iDFS/DFS/EFS,1.32,1.04,1.68,1.44,1.08,1.93
+NCT04177108,A Study of Ipatasertib in Combination With At,CT.gov v2,False,TNBC,Metastatic,ICI,242,2023,True,DOUBLE,PFS,0.49,0.28,0.85,1.17,0.55,2.51
+NCT01966471,A Study of Trastuzumab Emtansine (Kadcyla) Pl,CT.gov v2,False,HER2+,Early,ADC,1846,2019,True,NONE,iDFS/DFS/EFS,0.97,0.71,1.32,1.24,0.83,1.84
+NCT00045032,HERA,CT.gov v2,True,HER2+,Early,HER2-Targeted,5099,2005,False,NONE,iDFS/DFS/EFS,0.54,0.44,0.67,0.75,0.47,1.21
+NCT01120184,A Study of Trastuzumab Emtansine (T-DM1) Plus,CT.gov v2,False,HER2+,Metastatic,ADC,1095,2014,False,TRIPLE,PFS,0.91,0.73,1.13,0.93,0.73,1.2
+NCT01095003,Trial of Vinflunine Plus Capecitabine in Adva,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,770,2011,False,NONE,PFS,0.84,0.71,0.99,0.98,0.83,1.15
+NCT01602380,FALCON,CT.gov v2,True,HR+/HER2-,Metastatic,PI3K/AKT/SERD/ET,462,2016,False,QUADRUPLE,PFS,0.797,0.637,0.999,0.966,0.773,1.206
+NCT00754845,Letrozole in Breast Cancer Who Have Received ,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,1918,2015,False,TRIPLE,iDFS/DFS/EFS,0.66,0.48,0.91,0.97,0.73,1.28
+NCT00435409,A Study Of Sunitinib In Combination With Cape,CT.gov v2,False,Mixed/Unselected,Unspecified,Cytotoxic/Other,442,2009,False,NONE,PFS,1.2239,0.9487,1.5789,1.0372,0.8322,1.2927
+NCT00295620,SALSA,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,3484,2017,False,NONE,iDFS/DFS/EFS,0.93,0.79,1.11,1.02,0.83,1.25
+NCT00520975,Bevacizumab in Treating Patients With Metasta,CT.gov v2,False,HER2+,Metastatic,HER2-Targeted,96,2015,False,TRIPLE,PFS,0.73,0.43,1.23,1.09,0.61,1.97
+NCT01674140,e3,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,1939,2022,True,DOUBLE,iDFS/DFS/EFS,0.94,0.77,1.14,0.97,0.75,1.26
+NCT00490139,ALTTO,CT.gov v2,False,HER2+,Early,HER2-Targeted,8381,2013,False,NONE,iDFS/DFS/EFS,0.84,0.71,1.0,0.8,0.62,1.03
+NCT02555657,Study of Single Agent Pembrolizumab (MK-3475),CT.gov v2,False,TNBC,Metastatic,ICI,622,2019,True,NONE,PFS,1.6,1.33,1.92,0.97,0.82,1.15
+NCT02896855,PUFFIN,CT.gov v2,False,HER2+,Metastatic,HER2-Targeted,243,2018,True,DOUBLE,PFS,0.69,0.49,0.99,0.68,0.45,1.03
+NCT00553410,SOLE,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,4884,2018,True,NONE,iDFS/DFS/EFS,1.08,0.93,1.26,0.85,0.68,1.06
+NCT01881230,tnAcity,CT.gov v2,False,TNBC,Metastatic,Cytotoxic/Other,191,2016,False,NONE,PFS,1.692,1.089,2.629,1.375,0.882,2.143
+NCT02297438,A Study Of Palbociclib (PD-0332991) + Letrozo,CT.gov v2,False,HR+/HER2-,Metastatic,CDK4/6i,340,2020,True,QUADRUPLE,PFS,0.677,0.529,0.867,0.947,0.698,1.286
+NCT03197935,IMpassion031,CT.gov v2,False,TNBC,Early,ICI,333,2020,True,DOUBLE,iDFS/DFS/EFS,0.76,0.47,1.21,0.56,0.3,1.04
+NCT00312208,Docetaxel in Breast Cancer,CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,3299,2008,False,NONE,iDFS/DFS/EFS,1.0,0.86,1.16,0.91,0.75,1.11
+NCT03371017,IMpassion132,CT.gov v2,False,TNBC,Metastatic,ICI,595,2024,True,QUADRUPLE,PFS,0.96,0.78,1.19,0.93,0.73,1.2
+NCT00038467,IES,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,4740,2003,False,DOUBLE,iDFS/DFS/EFS,0.69,0.58,0.82,0.913,0.806,1.036
+NCT04740918,KATE3,CT.gov v2,False,HER2+,Metastatic,ADC,96,2024,True,DOUBLE,PFS,0.75,0.44,1.28,1.59,0.39,6.43
+NCT03337724,IPATunity130,CT.gov v2,False,TNBC,Metastatic,PI3K/AKT/SERD/ET,579,2023,True,TRIPLE,PFS,1.02,0.71,1.45,1.08,0.73,1.58
+NCT00036270,TEAM,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,9779,2008,False,NONE,iDFS/DFS/EFS,0.89,0.77,1.03,1.0,0.89,1.14
+NCT02032823,OlympiA,CT.gov v2,True,HER2- (gBRCA),Early,PARPi,1837,2020,True,TRIPLE,iDFS/DFS/EFS,0.581,0.409,0.816,0.678,0.468,0.973
+NCT00878709,ExteNET,CT.gov v2,True,HER2+,Early,HER2-Targeted,2840,2014,False,QUADRUPLE,iDFS/DFS/EFS,0.66,0.49,0.9,0.952,0.747,1.212
+NCT01998906,A Study of Herceptin (Trastuzumab) in Combina,CT.gov v2,False,HER2+,Early,HER2-Targeted,330,2012,False,NONE,iDFS/DFS/EFS,0.65,0.44,0.96,0.59,0.35,1.02
+NCT01358877,APHINITY,CT.gov v2,True,HER2+,Early,HER2-Targeted,4804,2016,False,DOUBLE,iDFS/DFS/EFS,0.81,0.66,1.0,0.89,0.66,1.21
+NCT02492711,SOPHIA,CT.gov v2,True,HER2+,Metastatic,HER2-Targeted,624,2021,True,NONE,PFS,0.76,0.593,0.979,0.95,0.774,1.165
+NCT01610284,BELLE-2,CT.gov v2,False,HR+/HER2-,Metastatic,PI3K/AKT/SERD/ET,1147,2015,False,QUADRUPLE,PFS,0.78,0.67,0.89,0.87,0.74,1.02
+NCT01250379,A Study of Avastin (Bevacizumab) in Combinati,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,494,2013,False,NONE,PFS,0.79,0.65,0.97,0.96,0.76,1.21
+NCT00080301,Novel Epothilone Plus Capecitabine Versus Cap,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,752,2006,False,NONE,PFS,0.75,0.64,0.88,0.9,0.77,1.05
+NCT05104866,"A Phase-3, Open-Label, Randomized Study of Da",CT.gov v2,True,HR+/HER2-,Metastatic,ADC,732,2024,True,NONE,PFS,0.63,0.49,0.8,1.01,0.83,1.23
+NCT00066703,TEXT,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,2672,2011,False,NONE,iDFS/DFS/EFS,0.717,0.602,0.855,0.98,0.79,1.22
+NCT02429427,REACT,CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,2639,2019,True,TRIPLE,iDFS/DFS/EFS,0.97,0.8,1.17,0.97,0.76,1.22
+NCT00066573,Exemestane or Anastrozole in Treating Postmen,CT.gov v2,False,HR+/HER2-,Early,PI3K/AKT/SERD/ET,7576,2010,False,QUADRUPLE,iDFS/DFS/EFS,1.02,0.87,1.18,0.93,0.77,1.13
+NCT01945775,EMBRACA,CT.gov v2,True,Mixed/Unselected,Metastatic,PARPi,431,2017,False,NONE,PFS,0.542,0.413,0.711,0.848,0.67,1.073
+NCT00022516,22-00,CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,1086,2015,False,NONE,iDFS/DFS/EFS,0.84,0.6,1.06,0.87,0.65,1.17
+NCT00382018,S0500 Treatment Decision Making Based on Bloo,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,624,2015,False,NONE,PFS,0.92,0.64,1.32,1.0,0.69,1.47
+NCT01772472,A Study of Trastuzumab Emtansine Versus Trast,CT.gov v2,True,HER2+,Early,ADC,1486,2018,True,NONE,iDFS/DFS/EFS,0.54,0.44,0.66,0.7,0.53,0.91
+NCT02000622,OlympiAD,CT.gov v2,True,Mixed/Unselected,Metastatic,PARPi,302,2016,False,NONE,PFS,0.58,0.43,0.8,0.9,0.63,1.29
+NCT00320385,Lapatinib In Combination With Trastuzumab Ver,CT.gov v2,True,HER2+,Metastatic,HER2-Targeted,296,2007,False,NONE,PFS,0.73,0.57,0.93,0.75,0.53,1.07
+NCT00236899,Phase III Study of Two Different Schedules (W,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,241,2010,False,NONE,PFS,1.14,0.87,1.5,0.98,0.69,1.37
+NCT00703326,Phase III Study of Docetaxel + Ramucirumab or,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,1144,2013,False,DOUBLE,PFS,0.88,0.75,1.01,0.95,0.81,1.1
+NCT00785291,"Paclitaxel, Nab-paclitaxel, or Ixabepilone Wi",CT.gov v2,False,HER2+,Metastatic,Cytotoxic/Other,799,2013,False,NONE,PFS,1.2,1.0,1.45,1.17,0.92,1.47
+NCT01942135,Palbociclib (PD-0332991) Combined With Fulves,CT.gov v2,True,HR+/HER2-,Metastatic,CDK4/6i,521,2014,False,TRIPLE,PFS,0.422,0.318,0.56,0.814,0.644,1.029
+NCT00393939,SUN 1064,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,594,2010,False,NONE,PFS,0.9222,0.7156,1.1885,1.1539,0.9209,1.4458
+NCT00281658,Study In Women And Men With Metastatic Breast,CT.gov v2,False,HER2+,Metastatic,HER2-Targeted,444,2010,False,DOUBLE,PFS,0.54,0.44,0.66,0.74,0.58,0.94
+NCT03036488,Study of Pembrolizumab (MK-3475) Plus Chemoth,CT.gov v2,True,TNBC,Early,ICI,1174,2025,True,QUADRUPLE,iDFS/DFS/EFS,0.68,0.54,0.86,0.64,0.49,0.85
+NCT03901339,TROPiCS-02,CT.gov v2,True,HR+/HER2-,Metastatic,ADC,543,2023,True,NONE,PFS,0.653,0.526,0.812,0.788,0.652,0.952
+NCT00929240,A Study of Avastin (Bevacizumab) + Xeloda (Ca,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,287,2014,False,NONE,PFS,0.383,0.266,0.551,0.425,0.263,0.685
+NCT00600340,TURANDOT,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,564,2014,False,NONE,PFS,1.32,1.08,1.61,1.027,,1.606
+NCT00041119,Four Versus Six Cycles of Cyclophosphamide/Do,CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,3871,2012,False,NONE,iDFS/DFS/EFS,1.03,0.84,1.28,1.12,0.84,1.49
+NCT01808573,NALA,CT.gov v2,True,HER2+,Metastatic,HER2-Targeted,621,2018,True,NONE,PFS,0.762,0.626,0.926,0.881,0.723,1.073
+NCT00667251,Chemotherapy and Lapatinib or Trastuzumab in ,CT.gov v2,False,HER2+,Metastatic,HER2-Targeted,652,2012,False,NONE,PFS,1.367,1.133,1.648,1.3786,1.0246,1.8549
+NCT00333775,A Study of Bevacizumab (Avastin) in Women Wit,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,736,2007,False,TRIPLE,PFS,0.79,0.63,0.98,0.92,0.62,1.37
+NCT00553358,Neo ALTTO,CT.gov v2,False,HER2+,Early,HER2-Targeted,455,2010,False,NONE,iDFS/DFS/EFS,0.878,0.57,1.34,0.788,0.46,1.34
+NCT02131064,A Study Evaluating Trastuzumab Emtansine Plus,CT.gov v2,False,HER2+,Early,ADC,444,2015,False,NONE,iDFS/DFS/EFS,2.61,1.36,4.98,1.21,0.37,3.96
+NCT01663727,Study To Evaluate the Efficacy and Safety Of ,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,481,2014,False,DOUBLE,PFS,0.68,0.51,0.91,0.94,0.75,1.18
+NCT00829166,EMILIA,CT.gov v2,True,HER2+,Metastatic,ADC,991,2012,False,NONE,PFS,0.65,0.549,0.771,0.682,0.548,0.849
+NCT01492101,BEACON,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,852,2016,False,NONE,PFS,0.926,0.798,1.075,0.872,0.747,1.019
+NCT00024102,Comparison of Combination Chemotherapy Regime,CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,633,2008,False,NONE,iDFS/DFS/EFS,2.09,1.38,3.17,1.85,1.11,3.08
+NCT01234337,Phase III Trial Comparing Capecitabine in Com,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,537,2014,False,QUADRUPLE,PFS,0.973,0.779,1.217,1.195,0.943,1.513
+NCT02586025,PEONY,CT.gov v2,False,HER2+,Early,HER2-Targeted,329,2017,False,TRIPLE,iDFS/DFS/EFS,0.53,0.32,0.89,0.53,0.23,1.19
+NCT00373113,A Clinical Trial Comparing Efficacy And Safet,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,482,2009,False,NONE,PFS,1.47,1.156,1.869,1.202,0.896,1.611
+NCT03786094,FORTRESS,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,432,2021,True,NONE,PFS,1.1,0.85,1.41,1.08,0.66,1.77
+NCT02115282,Exemestane With or Without Entinostat in Trea,CT.gov v2,False,HR+/HER2-,Metastatic,PI3K/AKT/SERD/ET,608,2020,True,DOUBLE,PFS,0.87,0.67,1.13,0.99,0.82,1.21
+NCT03493854,FeDeriCa,CT.gov v2,False,HER2+,Early,HER2-Targeted,500,2019,True,NONE,iDFS/DFS/EFS,1.2,0.68,2.11,1.26,0.58,2.72
+NCT00266799,The Efficacy and Safety of Pegylated Liposoma,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,210,2010,False,NONE,PFS,1.08,0.76,1.54,1.12,0.79,1.58
+NCT03726879,IMpassion050,CT.gov v2,False,HER2+,Early,ADC,454,2021,True,DOUBLE,iDFS/DFS/EFS,0.9,0.5,1.59,0.89,0.4,2.0
+NCT03125902,IMpassion131,CT.gov v2,False,TNBC,Metastatic,ICI,653,2019,True,DOUBLE,PFS,0.86,0.7,1.05,1.16,0.92,1.48
+NCT00433511,"Doxorubicin Hydrochloride, Cyclophosphamide, ",CT.gov v2,False,Mixed/Unselected,Early,Cytotoxic/Other,4994,2014,False,NONE,iDFS/DFS/EFS,0.87,0.71,1.06,0.89,0.68,1.17
+NCT00391092,A Study of Avastin (Bevacizumab) in Combinati,CT.gov v2,False,HER2+,Metastatic,HER2-Targeted,424,2014,False,NONE,PFS,0.82,0.65,1.02,1.01,0.74,1.38
+NCT02340221,SANDPIPER,CT.gov v2,False,HR+/HER2-,Metastatic,PI3K/AKT/SERD/ET,631,2021,True,DOUBLE,PFS,0.7,0.56,0.89,0.85,0.58,1.25
+NCT00630032,TavIx,CT.gov v2,False,TNBC,Early,Cytotoxic/Other,762,2017,False,NONE,iDFS/DFS/EFS,0.8,0.59,1.1,0.97,0.67,1.42
+NCT03778931,EMERALD,CT.gov v2,True,HR+/HER2-,Metastatic,PI3K/AKT/SERD/ET,478,2021,True,NONE,PFS,0.697,0.552,0.88,0.742,0.536,1.025
+NCT00082433,Epothilone (Ixabepilone) Plus Capecitabine Ve,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,1221,2008,False,NONE,PFS,0.79,0.69,0.9,0.9,0.78,1.03
+NCT02054338,VICTORIA,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,1004,2011,False,NONE,PFS,1.05,0.91,1.2,0.98,0.87,1.19
+NCT01125566,LUX-Breast 1: BIBW 2992 (Afatinib) in HER2-po,CT.gov v2,False,HER2+,Metastatic,HER2-Targeted,508,2013,False,NONE,PFS,1.1,0.87,1.41,1.3,1.03,1.63
+NCT02819518,Study of Pembrolizumab (MK-3475) Plus Chemoth,CT.gov v2,True,TNBC,Metastatic,ICI,882,2021,True,QUADRUPLE,PFS,0.82,0.7,0.98,0.89,0.76,1.05
+NCT02513394,PALLAS,CT.gov v2,False,HR+/HER2-,Early,CDK4/6i,5796,2020,True,NONE,iDFS/DFS/EFS,0.96,0.81,1.14,1.32,0.98,1.78
+NCT00091442,A Study of Docetaxel Monotherapy or DOXIL and,CT.gov v2,False,Mixed/Unselected,Metastatic,Cytotoxic/Other,751,2008,False,NONE,PFS,0.65,0.55,0.77,1.06,0.86,1.3
